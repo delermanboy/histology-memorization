@@ -1,10 +1,22 @@
-[![组胚大题背诵 · 按章阅读 · 隐藏答案 · 随机抽查](showcase/cover.jpg)](https://delermanboy.github.io/histology-memorization/)
+<a href="https://delermanboy.github.io/histology-memorization/"><img width="100%" src="reel/cover.jpg" alt="组胚大题背诵"></a>
 
-# 组胚大题背诵
+<p align="center"><a href="https://delermanboy.github.io/histology-memorization/"><img width="32.8%" src="reel/open.svg" alt="打开讲义"></a><a href="https://delermanboy.github.io/histology-memorization/reel/#demo"><img width="32.8%" src="reel/play.svg" alt="翻开卡片"></a><a href="https://delermanboy.github.io/histology-memorization/reel/#film"><img width="32.8%" src="reel/watch.svg" alt="短片 00:13"></a></p>
 
 把组织学与胚胎学的大题做成可以遮住答案、按章检索的复习卡。
 
-**[↗ 在线体验](https://delermanboy.github.io/histology-memorization/)**　 ·　 [界面预览](#界面预览)　 ·　 [本地运行](#本地运行)
+## 先回忆，再翻页
+
+翻开复习卡核对关键词，换一张继续自测。 [打开交互演示 ↗](https://delermanboy.github.io/histology-memorization/reel/#demo)
+
+<a href="https://delermanboy.github.io/histology-memorization/reel/#demo"><img width="100%" src="reel/interaction.gif" alt="先回忆，再翻页"></a>
+
+<sub>示例复习卡独立于原题库。</sub>
+
+## 合上讲义，抽一道题
+
+抽一道大题，口述后展开答案，再换一张卡片。 [观看 13 秒实录 ↗](https://delermanboy.github.io/histology-memorization/reel/#film)
+
+<a href="https://delermanboy.github.io/histology-memorization/reel/#film"><img width="100%" src="reel/live.gif" alt="从讲义进入随机抽查 · 展开答案，逐点核对 · 抽取下一题"></a>
 
 ## 先试着回答，再看讲义
 
@@ -12,13 +24,14 @@
 
 这是第一章里的一道题。把答案藏起来，先说出自己的版本，再展开原文逐点比较。确认掌握后，将它从未掌握题目里移出。
 
-## 界面预览
+<details>
+<summary>展开原始界面截图</summary>
 
 | 章节讲义 | 随机抽查 |
 | :---: | :---: |
 | [![章节讲义](showcase/detail.jpg)](showcase/detail.jpg) | [![随机抽查](showcase/home.jpg)](showcase/home.jpg) |
 
-<sub>封面为主题插画，仅作视觉展示。上方两图为项目界面截图。</sub>
+</details>
 
 ## 本地运行
 
