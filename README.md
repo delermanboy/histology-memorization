@@ -1,6 +1,6 @@
 <a href="https://delermanboy.github.io/histology-memorization/"><img width="100%" src="reel/cover.jpg" alt="组胚大题背诵"></a>
 
-<p align="center"><a href="https://delermanboy.github.io/histology-memorization/"><img width="32.8%" src="reel/open.svg" alt="打开讲义"></a><a href="https://delermanboy.github.io/histology-memorization/reel/#demo"><img width="32.8%" src="reel/play.svg" alt="翻开卡片"></a><a href="https://delermanboy.github.io/histology-memorization/reel/#film"><img width="32.8%" src="reel/watch.svg" alt="短片 00:13"></a></p>
+<p align="center"><a href="https://delermanboy.github.io/histology-memorization/"><img width="32.8%" src="reel/open.svg" alt="打开讲义"></a><a href="https://delermanboy.github.io/histology-memorization/reel/#demo"><img width="32.8%" src="reel/play.svg" alt="翻开卡片"></a><a href="https://delermanboy.github.io/delermanboy/watch/histology-memorization/"><img width="32.8%" src="reel/watch.svg" alt="短片 00:13"></a></p>
 
 把组织学与胚胎学的大题做成可以遮住答案、按章检索的复习卡。
 
@@ -42,3 +42,7 @@ python -m http.server 8000
 ~~~
 
 打开 [本地页面](http://localhost:8000/组胚大题背诵.html)。入口文件为 [`组胚大题背诵.html`](组胚大题背诵.html)。
+
+---
+
+<sub>[作品放映室](https://delermanboy.github.io/delermanboy/)　 /　 [全部 14 部短片](https://delermanboy.github.io/delermanboy/#works)　 ·　 接着看　[组胚修炼场 ↗](https://delermanboy.github.io/delermanboy/watch/histology-quiz/)</sub>
